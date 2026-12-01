@@ -11,7 +11,7 @@ const guidesData = require('./data/guides.js')
 
 // Single route handler for all guides and layout variants
 
-router.get('/guides/:guideId/:pageSlug?', (req, res, next) => {
+router.get('/guides/:guideId{/:pageSlug}', (req, res, next) => {
     const { guideId } = req.params
     const pageSlug = req.params.pageSlug || 'index'
     const guide = guidesData[guideId]
