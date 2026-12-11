@@ -30,18 +30,14 @@ includes mobile navigation #}
 <div class="govuk-grid-row">
     <div class="govuk-grid-column-two-thirds">
         {# Combined heading #}
-
-         <h1 class="govuk-heading-xl">
-            <span role="text">
-                
-                    <!-- Guide title -->
-                    {{ currentGuide.title }}
-                
-                <span class="govuk-visually-hidden"> - </span>
-
-                <span class="govuk-heading-l govuk-!-margin-top-6">
+        <h1 class="govuk-heading-xl govuk-!-margin-bottom-0">
+            <span role="text">                 
                 <!-- Chapter title -->
                 {{ currentPageTitle }}
+                <span class="govuk-heading-l govuk-!-margin-top-6 govuk-!-margin-bottom-0">
+                    <span class="govuk-visually-hidden"> - </span>
+                    <!-- Guide title -->
+                    {{ currentGuide.title }}
                 </span>
             </span>
         </h1>

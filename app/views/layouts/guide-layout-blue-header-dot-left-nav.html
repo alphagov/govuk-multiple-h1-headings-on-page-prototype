@@ -42,13 +42,12 @@ includes mobile navigation #}
                 {# Combined heading #}
                 <h1 class="govuk-heading-xl govuk-!-margin-bottom-0">
                     <span role="text">                 
-                        <!-- Guide title -->
-                        {{ currentGuide.title }}
-                        <span class="govuk-visually-hidden"> - </span>
-
+                        <!-- Chapter title -->
+                        {{ currentPageTitle }}
                         <span class="govuk-heading-l govuk-!-margin-top-6 govuk-!-margin-bottom-0">
-                            <!-- Chapter title -->
-                            {{ currentPageTitle }}
+                            <span class="govuk-visually-hidden"> - </span>
+                            <!-- Guide title -->
+                            {{ currentGuide.title }}
                         </span>
                     </span>
                 </h1>

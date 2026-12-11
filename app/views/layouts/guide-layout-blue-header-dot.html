@@ -37,18 +37,17 @@ includes mobile navigation #}
 <header class="gem-c-inverse-header gem-c-inverse-header--full-width govuk-!-padding-bottom-8 govuk-!-margin-bottom-0">
     <div class="govuk-width-container"> 
         <div class="govuk-grid-row">
-            <div class="govuk-grid-column-two-thirds">
+            <div class="govuk-grid-column-full">
 
                 {# Combined heading #}
                 <h1 class="govuk-heading-xl govuk-!-margin-bottom-0">
                     <span role="text">                 
-                        <!-- Guide title -->
-                        {{ currentGuide.title }}
-                        <span class="govuk-visually-hidden"> - </span>
-
+                        <!-- Chapter title -->
+                        {{ currentPageTitle }}
                         <span class="govuk-heading-l govuk-!-margin-top-6 govuk-!-margin-bottom-0">
-                            <!-- Chapter title -->
-                            {{ currentPageTitle }}
+                            <span class="govuk-visually-hidden"> - </span>
+                            <!-- Guide title -->
+                            {{ currentGuide.title }}
                         </span>
                     </span>
                 </h1>
