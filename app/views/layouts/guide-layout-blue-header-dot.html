@@ -1,17 +1,17 @@
 {% extends "layouts/main.html" %}
 
-{# Template with combined heading on a blue background: the guide title as xl on top and chapter title as xl caption below 
-includes mobile navigation #}
+{# Template with combined heading on a blue background: the chapter name as xl heading on top and guide title as heading large below 
+ #}
 
 {% from "includes/guide-step-by-step-header.njk" import renderStepByStepHeader %}
 {% from "includes/guide-step-by-step-nav.njk" import renderStepNavSidebar %}
 {% from "includes/guide-subnav.njk" import renderGuideSubnavHeadingInThisGuideDot  %}
-{% from "includes/guide-service-nav.njk" import renderGuideServiceNav  %}
+
 {% from "includes/guide-pagination.njk" import renderGuidePagination %}
 {% from "includes/guide-related.njk" import renderRelatedContentNoBorder, renderExploreTopics  %}
 
 {% block pageTitle %}
-    {{ currentGuide.title }}: {{ currentPageTitle }} - GOV.UK
+   {{ currentPageTitle }}: {{ currentGuide.title }} - GOV.UK
 {% endblock %}
 
 {% block container %}
