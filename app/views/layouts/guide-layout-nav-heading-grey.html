@@ -15,6 +15,12 @@ includes mobile navigation #}
     {{ currentGuide.title }}: {{ currentPageTitle }} - GOV.UK
 {% endblock %}
 
+{% block govukHeader %}
+  {{ govukHeader ({
+    homepageUrl: "#"
+  }) }}
+{% endblock %}
+
 {% block beforeContent %}
     {% if currentGuide.stepByStep %}
         {{ renderStepByStepHeader(currentGuide.stepByStep) }}
